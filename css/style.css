@@ -419,9 +419,12 @@ body {
 }
 
 
-.flip-card.flipped {
+.flip-card:hover {
   transform: rotateY(180deg);
 }
+/* .flip-back:hover{
+  transform: rotateY(180deg);
+} */
 
 
 /* ============================================
