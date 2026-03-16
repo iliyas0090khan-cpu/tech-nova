@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <title>document</title>
+</head>
+
+
+<body>
+    <header>
+
+
+
+
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <span class="tech">Tech</span>
+                        <span class="nova">Nova</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#navbarOffcanvasLg" aria-controls="navbarOffcanvasLg"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="navbarOffcanvasLg">
+
+                    <div class="offcanvas-header">
+                        <div class="logo">
+                            <span class="tech">Tech</span>
+                            <span class="nova">Nova</span>
+                        </div>
+
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                    </div>
+
+                    <div class="offcanvas-body justify-content-end align-items-center">
+                        <ul class="navbar-nav align-items-center justify-content-center">
+                            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#about-us">About</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Services
+                                </a>
+                                <ul class="dropdown-menu text-white">
+                                    <li><a class="dropdown-item" href="#">Web-Development</a></li>
+                                    <li><a class="dropdown-item" href="#">UI & UX Design</a></li>
+                                    <li>
+
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">Frontend-Development</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+
+                            <li class="nav-item ms-lg-3">
+                                <a href="#" class=" btn-primary" onclick="openForm()">Get Started</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+        </nav>
+
+
+    </header>
+    <main>
+        <section class="hero">
+
+            <div class="hero-container">
+
+                <div class="hero-text">
+                    <h1>Innovative IT Solutions for the Modern World</h1>
+
+                    <p>
+                        At TechNova, we design and develop powerful digital solutions that help businesses grow faster,
+                        scale smarter, and succeed in the digital era.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#" class="btn-primary">Get Started</a>
+                        <a href="#" class="btn-secondary">View Services</a>
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+                    <img src="image/photo-1518770660439-4636190af475.jpg" alt="tech">
+                </div>
+
+            </div>
+
+        </section>
+        <section class="client-stats text-white  " id="about-us">
+
+            <div class="container">
+                <div class="typography text-center   ">
+                    <span>What We Wo</span>
+                    <h2>About us</h2>
+                    <p>We don't just build digital products — we engineer experiences that drive real growth. From
+                        startups to enterprises, we turn bold ideas into powerful solutions.</p>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 g-4">
+                    <div class="col">
+                        <div class="card">
+                            <img src="image/family-savings.webp" class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <h4>500+</h4>
+                                <h5 class="card-title">Clients served</h5>
+                                <p class="card-text">We have successfully delivered high-quality digital solutions to
+                                    startups, small businesses, and large enterprises across different industries.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img src="image/projects.webp" class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <h4>1,200+</h4>
+                                <h5 class="card-title">Projects Delivered</h5>
+                                <p class="card-text">We have successfully delivered innovative web and software projects
+                                    that help businesses improve efficiency and grow in the digital world.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img src="image/guarranted.webp" class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <h4>99%</h4>
+                                <h5 class="card-title">Uptime Guaranteed</h5>
+                                <p class="card-text ">We guarantee high-quality digital solutions built with modern
+                                    technology, strong security, and reliable performance to ensure complete client
+                                    satisfaction.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img src="image/experience.webp" class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <h4>10+</h4>
+
+                                <h5 class="card-title">Years of experience</h5>
+                                <p class="card-text">With years of industry experience, our team delivers modern digital
+                                    solutions that combine creativity, technology, and reliable performance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section class="services" id="services">
+            <div class="container">
+
+                <div class="typography text-center">
+                    <span>What We Do</span>
+                    <h2>Our Services</h2>
+                    <p>End-to-end digital solutions crafted to grow your business — from idea to launch and beyond.</p>
+
+                </div>
+                <div class="for-grid">
+                    <div class="card p-0 ps-3  mb-3 card-border ">
+                        <div class="card-header bg-transparent border-success pt-3 ">
+                            <i class="bi bi-globe w"></i>
+                        </div>
+                        <div class="card-body text-success p-0 ps-3 pe-1 ">
+                            <h5 class="card-title text-start ">Web-Development</h5>
+                            <p class="card-text text-start">We create modern and responsive websites designed to provide
+                                excellent user experiences across all devices.
+                                Our development process focuses on clean code, strong performance, and scalability.
+                                We use the latest technologies to build reliable and secure web solutions.
+                                Our goal is to help businesses grow and succeed in the digital world..</p>
+                        </div>
+                        <div class="card-footer  ">Learn More</div>
+                    </div>
+                    <div class="card p-0 ps-3  mb-3 card-border ">
+                        <div class="card-header bg-transparent border-success pt-3 ">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <div class="card-body text-success p-0 ps-3 pe-1 ">
+                            <h5 class="card-title text-start ">Mobile App Development</h5>
+                            <p class="card-text text-start">We build modern and user-friendly mobile applications for
+                                both Android and iOS platforms.
+                                Our apps are designed to deliver smooth performance and engaging user experiences.
+                                We use the latest technologies to create secure and scalable mobile solutions.
+                                Our goal is to help businesses connect with customers through powerful mobile apps.</p>
+                        </div>
+                        <div class="card-footer  ">Learn More</div>
+                    </div>
+                    <div class="card p-0 ps-3  mb-3 card-border ">
+                        <div class="card-header bg-transparent border-success pt-3 ">
+                            <i class="bi bi-cart4"></i>
+                        </div>
+                        <div class="card-body text-success p-0 ps-3 pe-1 ">
+                            <h5 class="card-title text-start ">E-Commerce Solutions</h5>
+                            <p class="card-text text-start">We build powerful e-commerce platforms that help businesses
+                                sell products online with ease.
+                                Our solutions are designed to be secure, fast, and fully responsive.</p>
+                        </div>
+                        <div class="card-footer  ">Learn More</div>
+                    </div>
+                    <div class="card p-0 ps-3  mb-3 card-border ">
+                        <div class="card-header bg-transparent border-success pt-3 ">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <div class="card-body text-success p-0 ps-3 pe-1 ">
+                            <h5 class="card-title text-start ">SEO & Digital Marketing</h5>
+                            <p class="card-text text-start">We help businesses grow their online presence through
+                                effective SEO and digital marketing strategies.
+                                Our team focuses on improving search rankings and increasing website visibility.</p>
+                        </div>
+                        <div class="card-footer  ">Learn More</div>
+                    </div>
+                    <div class="card p-0 ps-3  mb-3 card-border ">
+                        <div class="card-header bg-transparent border-success pt-3 ">
+                            <i class="bi bi-palette"></i>
+                        </div>
+                        <div class="card-body text-success p-0 ps-3 pe-1 ">
+                            <h5 class="card-title text-start ">UI/UX Design</h5>
+                            <p class="card-text text-start">We design intuitive and visually engaging interfaces that
+                                enhance user experience. Our UI/UX design focuses on simplicity, usability, and seamless
+                                interaction to help users connect with your digital products effortlessly..</p>
+                        </div>
+                        <div class="card-footer  ">Learn More</div>
+                    </div>
+                    <div class="card p-0 ps-3  mb-3 card-border ">
+                        <div class="card-header bg-transparent border-success pt-3 ">
+                            <i class="bi bi-tools"></i>
+                        </div>
+                        <div class="card-body text-success p-0 ps-3 pe-1 ">
+                            <h5 class="card-title text-start ">Maintenance & Support</h5>
+                            <p class="card-text text-start">We provide reliable maintenance and technical support
+                                to keep your website running smoothly at all times.
+                                From regular updates to quick issue resolution,
+                                our team ensures your platform stays secure and optimized.</p>
+                        </div>
+                        <div class="card-footer  ">Learn More</div>
+                    </div>
+
+
+                </div>
+
+        </section>
+        <section class="our-projects">
+            <div class="container">
+                <div class="typography text-center">
+                    <span>Our Work</span>
+                    <h2>Our Portfolio</h2>
+                    <p>A showcase of projects we've built for clients across industries worldwide.</p>
+
+                </div>
+                <div class="all-projects text-white ">
+                    <span>web develpoment</span>
+                    <span>App Development</span>
+                    <span>E-Commerce</span>
+                    <span>Marketing</span>
+                    <span>UI/UX Design</span>
+                    <span>Maintenance</span>
+
+                </div>
+                <div class="flip-wrap pt-5 pb-5 ">
+                    <div class="flip-card">
+
+                        <!-- Front -->
+                        <div class="flip-front">
+                            <img src="image/free-ecommerce-platforms-in-post.webp" alt="Project Name" class="img-fluid">
+                            <div class="flip-front__overlay">
+                                <span class="flip-front__badge">E-Commerce</span>
+                                <div class="flip-front__title">Shopwill — Online Store</div>
+                            </div>
+                        </div>
+
+                        <!-- Back -->
+                        <div class="flip-back">
+                            <span class="flip-back__label">E-Commerce</span>
+                            <div class="flip-back__title">Shopwill — Online Store</div>
+                            <p class="flip-back__desc">Full-featured store with payment gateway and real-time order
+                                tracking.</p>
+                            <div class="flip-back__stat">
+                                <div class="stat-num">3×</div>
+                                <div class="stat-text">Sales increase<br>in 3 months</div>
+                            </div>
+                            <div class="flip-back__tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Stripe</span>
+                            </div>
+                            <a href="#" class="flip-back__link">View Live Site</a>
+                        </div>
+
+                    </div>
+                    <div class="flip-card">
+
+                        <!-- Front -->
+                        <div class="flip-front">
+                            <img src="image/development.webp" alt="Project Name" class="img-fluid">
+                            <div class="flip-front__overlay">
+                                <span class="flip-front__badge">It web</span>
+                                <div class="flip-front__title">Tech-Nova — It Firm</div>
+                            </div>
+                        </div>
+
+                        <!-- Back -->
+                        <div class="flip-back">
+                            <span class="flip-back__label">It web</span>
+                            <div class="flip-back__title">Tech-Nova — It Firm</div>
+                            <p class="flip-back__desc">“Innovative IT solutions to power your digital future.”</p>
+                            <div class="flip-back__stat">
+                                <div class="stat-num">4+</div>
+                                <div class="stat-text">Web-sites<br>in 3 months</div>
+                            </div>
+                            <div class="flip-back__tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Stripe</span>
+                            </div>
+                            <a href="#" class="flip-back__link">View Live Site</a>
+                        </div>
+
+                    </div>
+                    <div class="flip-card">
+
+                        <!-- Front -->
+                        <div class="flip-front">
+                            <img src="image/blog.webp" alt="Project Name" class="img-fluid">
+                            <div class="flip-front__overlay">
+                                <span class="flip-front__badge">Blogging</span>
+                                <div class="flip-front__title">Blogging — world wide</div>
+                            </div>
+                        </div>
+
+                        <!-- Back -->
+                        <div class="flip-back">
+                            <span class="flip-back__label">Blogging</span>
+                            <div class="flip-back__title">Blogging — world wide</div>
+                            <p class="flip-back__desc">“Where ideas, stories, and knowledge come to life.”</p>
+                            <div class="flip-back__stat">
+                                <div class="stat-num">400+</div>
+                                <div class="stat-text">Blogs written <br>in 3 months</div>
+                            </div>
+                            <div class="flip-back__tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Stripe</span>
+                            </div>
+                            <a href="#" class="flip-back__link">View Live Site</a>
+                        </div>
+
+                    </div>
+                    <div class="flip-card">
+
+                        <!-- Front -->
+                        <div class="flip-front">
+                            <img src="image/food corner.webp" alt="Project Name" class="img-fluid">
+                            <div class="flip-front__overlay">
+                                <span class="flip-front__badge">Food Corner</span>
+                                <div class="flip-front__title">Food Corner - Veg Stuff</div>
+                            </div>
+                        </div>
+
+                        <!-- Back -->
+                        <div class="flip-back">
+                            <span class="flip-back__label">Food Corner</span>
+                            <div class="flip-back__title">Food Corner - Veg Stuff</div>
+                            <p class="flip-back__desc">“Delicious flavors served fresh every day.”</p>
+                            <div class="flip-back__stat">
+                                <div class="stat-num">3×</div>
+                                <div class="stat-text">Sales increase<br>in 3 months</div>
+                            </div>
+                            <div class="flip-back__tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Stripe</span>
+                            </div>
+                            <a href="#" class="flip-back__link">View Live Site</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+        </section>
+
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="typography text-center">
+                    <span>CLIENT REVIEWS</span>
+                    <h2>What Our Clients Say</h2>
+                    <p>Real words from real clients who trusted us to build their vision.</p>
+
+                </div>
+                <div class="testimonials">
+                    <div class="testimonial-card">
+
+                        <p>"Amazing service and great support. Our website looks fantastic!"</p>
+
+                        <div class="client">
+                            <img src="https://i.pravatar.cc/80?img=12" alt="">
+                            <div>
+                                <h4>John Smith</h4>
+                                <span>CEO, TechSoft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+
+                        <p>"Professional team and very creative designers. Highly recommended."</p>
+
+                        <div class="client">
+                            <img src="https://i.pravatar.cc/80?img=32" alt="">
+                            <div>
+                                <h4>Sarah Lee</h4>
+                                <span>Founder, StartupHub</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+
+                        <p>"They delivered our project on time with excellent quality."</p>
+
+                        <div class="client">
+                            <img src="https://i.pravatar.cc/80?img=45" alt="">
+                            <div>
+                                <h4>David Miller</h4>
+                                <span>Marketing Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+        <section class="contact-us">
+
+            <div class="container">
+               
+                <div class="typography text-center">
+                    <span>Get In Touch</span>
+                    <h2>Contact Us</h2>
+                    <p>Have a project in mind? Let's talk. We respond within 24 hours.</p>
+
+                </div>
+                 <div class="form-section">
+                    <div class="form-container">
+
+                        <h2 class="text-white">Get Started With Us</h2>
+                        <p>Fill out the form and our team will contact you soon.</p>
+
+                        <form id="contactForm">
+
+                            <div class="input-group">
+                                <input type="text" id="name" placeholder="Full Name">
+                                <span class="error" id="nameError"></span>
+                            </div>
+
+                            <div class="input-group">
+                                <input type="email" id="email" placeholder="Email Address">
+                                <span class="error" id="emailError"></span>
+                            </div>
+
+                            <div class="input-group">
+                                <input type="tel" id="phone" placeholder="Phone Number">
+                                <span class="error" id="phoneError"></span>
+                            </div>
+
+                            <div class="input-group">
+                                <textarea id="message" placeholder="Your Message"></textarea>
+                                <span class="error" id="messageError"></span>
+                            </div>
+
+                            <button class="btn-1" type="submit">Submit</button>
+
+                        </form>
+
+                    </div>
+                </div>
+                <div class="contact-grid">
+                    <div class="for-contact-card">
+                        <div class="square">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                            <span class="for-text">EMAIL</span>
+                            <span class="for-id">hello@technova.com</span>
+                            <span class="for-word">We reply with in 24 hours</span>
+
+                        </div>
+                    </div>
+                    <div class="for-contact-card">
+                        <div class="square">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                            <span class="for-text">PHONE</span>
+                            <span class="for-id">+1 (555) 000-0000</span>
+                            <span class="for-word">Mon-Fri,9am-6pm</span>
+
+                        </div>
+                    </div>
+                    <div class="for-contact-card">
+                        <div class="square">
+                            <i class="bi bi-geo-fill"></i>
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                            <span class="for-text">OFFICE</span>
+                            <span class="for-id">New York, USA</span>
+                            <span class="for-word">123 Wall Street,NY 10001</span>
+
+                        </div>
+                    </div>
+                    <div class="for-contact-card">
+                        <div class="square">
+                            <i class="bi bi-clock"></i>
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                            <span class="for-text">RESPONSE TIME</span>
+                            <span class="for-id">Under 24 Hours</span>
+                            <span class="for-word">Guaranteed reply every time</span>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+        
+
+
+
+
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <span class="tech">Tech</span>
+                        <span class="nova">Nova</span>
+                    </div>
+                </a>
+                <p>Building modern digital solutions for businesses worldwide. We design, develop and deliver powerful
+                    IT services.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Mobile Apps</a></li>
+                    <li><a href="#">UI / UX Design</a></li>
+                    <li><a href="#">SEO Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>Email: info@technova.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Location: India</p>
+
+                <div class="socials">
+                    <a href="#">🌐</a>
+                    <a href="#">🐦</a>
+                    <a href="#">💼</a>
+                    <a href="#">📸</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechNova. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/myswiper.js"></script>
+    <script src="js/custo.js"></script>
+
+</body>
+
+</html>
