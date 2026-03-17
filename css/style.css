@@ -17,6 +17,25 @@ body {
   letter-spacing: 2px;
 }
 
+.my-toggler{
+    border:  1px solid #00f5ff !important;
+}
+.my-icon {
+  color: #00f5ff;
+  font-size: 30px;
+}
+.close-color{
+   color: #00f5ff;
+   font-size: 40px;
+   background: transparent;
+   
+       margin-left: 100px;
+    border: none;
+
+}
+
+
+
 .nova {
   background: linear-gradient(90deg, #00f5ff, #8b5cf6);
   -webkit-background-clip: text;
@@ -37,6 +56,7 @@ body {
   font-size: 18px;
 
 }
+
 
 
 
